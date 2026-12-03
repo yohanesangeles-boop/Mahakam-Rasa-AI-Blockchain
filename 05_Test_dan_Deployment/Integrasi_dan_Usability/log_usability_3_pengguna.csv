@@ -1,0 +1,4 @@
+pengguna_id,peran_uji,tugas_skenario,waktu_selesai_detik,berhasil,skor_sus_1_5,catatan_usability
+U01,Kurator Budaya (Suci Tonglo),Unggah foto Nasi Bekepor -> Analisis AI -> Narasi LLM -> Kurasi -> Pin IPFS -> Mint NFT,78,Ya,4.8,"Alur 4 tab jelas; peringatan non-gizi membantu kurator menjaga batas klaim."
+U02,Kreator Lokal (Ian Maulana),Unggah foto Ayam Cincane -> Koreksi kategori manual -> Pin IPFS -> Verifikasi SHA-256 di Galeri,64,Ya,4.6,"Dropdown koreksi manual mudah ditemukan; hasil CID dan SHA-256 langsung terlihat."
+U03,Penguji Teknis (Faiq Rafli Raihan),Uji berkas rusak (corrupt_image.jpg) + akun non-kurator + simulasi tamper IPFS,52,Ya,4.9,"Penolakan HTTP 400, blokir AccessControl, dan deteksi tamper merah berfungsi responsif."

@@ -1,0 +1,43 @@
+{
+  "dataset_summary": {
+    "total_images": 360,
+    "classes": [
+      "nasi_bekepor",
+      "ayam_cincane",
+      "gence_ruan",
+      "amplang_samarinda",
+      "sate_payau",
+      "sayur_asam_kutai"
+    ],
+    "split_counts": {
+      "train": 216,
+      "test": 72,
+      "val": 72
+    },
+    "group_counts": {
+      "test": 12,
+      "train": 36,
+      "val": 12
+    }
+  },
+  "cnn_mobilenetv2": {
+    "mode": "fine_tuned",
+    "pretrained_weights": true,
+    "best_val_macro_f1": 0.8449,
+    "test_accuracy": 0.625,
+    "test_precision_macro": 0.6623,
+    "test_recall_macro": 0.625,
+    "test_macro_f1": 0.5984,
+    "mean_preprocess_ms": 1.383,
+    "mean_inference_ms": 14.169
+  },
+  "baseline_svm_glcm": {
+    "model": "SVM_RBF (Color_Histogram_RGB_HSV + GLCM_d1_d2)",
+    "test_accuracy": 0.0833,
+    "test_precision_macro": 0.05,
+    "test_recall_macro": 0.0833,
+    "test_macro_f1": 0.0625,
+    "mean_preprocess_ms": 6.141,
+    "mean_inference_ms": 0.52
+  }
+}

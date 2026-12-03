@@ -1,0 +1,6 @@
+﻿Network: Ethereum Sepolia Testnet (chainId: 11155111)
+Contract Address: 0xB65389E723f37DaF3521C23b74f63c83b10Ed432
+Deployer / Curator: 0x6Ab7056B3c6D488cDA4400C1dF93Bbd857e8dC22
+Deploy Gas: 14309106
+Mint Gas: 1477553
+Explorer: https://sepolia.etherscan.io/address/0xB65389E723f37DaF3521C23b74f63c83b10Ed432

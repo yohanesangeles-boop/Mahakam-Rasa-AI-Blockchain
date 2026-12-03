@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #f3f8fe;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Arus Air Tenang Kiri - Kanan */
+@keyframes waterCurrentRight {
+  0% {
+    transform: translate3d(-16%, -6px, 0) scaleX(0.96);
+  }
+  50% {
+    transform: translate3d(0%, 8px, 0) scaleX(1.04);
+  }
+  100% {
+    transform: translate3d(16%, -4px, 0) scaleX(0.98);
+  }
+}
+
+@keyframes waterCurrentLeft {
+  0% {
+    transform: translate3d(16%, 6px, 0) scaleX(1.02);
+  }
+  50% {
+    transform: translate3d(0%, -8px, 0) scaleX(0.96);
+  }
+  100% {
+    transform: translate3d(-16%, 5px, 0) scaleX(1.03);
+  }
+}
+
+@keyframes waveSway {
+  0% {
+    transform: translateX(-4%);
+  }
+  100% {
+    transform: translateX(4%);
+  }
+}
+
+/* Animasi Fokus Tombol Utama */
+@keyframes btnGlowPulse {
+  0%, 100% {
+    box-shadow: 0 10px 24px -6px rgba(2, 132, 199, 0.35), 0 0 0 0 rgba(56, 189, 248, 0.35);
+    transform: translateY(0px);
+  }
+  50% {
+    box-shadow: 0 16px 32px -4px rgba(2, 132, 199, 0.50), 0 0 0 6px rgba(125, 211, 252, 0.22);
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes btnShimmerSweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  45%, 100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+@keyframes arrowNudge {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes btnSecondaryBreath {
+  0%, 100% {
+    box-shadow: 0 4px 14px -4px rgba(14, 165, 233, 0.12);
+    border-color: rgba(186, 230, 253, 0.9);
+  }
+  50% {
+    box-shadow: 0 10px 22px -4px rgba(14, 165, 233, 0.25);
+    border-color: rgba(56, 189, 248, 0.85);
+  }
+}
+
+.animate-water-right {
+  animation: waterCurrentRight 13s ease-in-out infinite alternate;
+}
+
+.animate-water-left {
+  animation: waterCurrentLeft 16s ease-in-out infinite alternate;
+}
+
+.animate-wave-sway {
+  animation: waveSway 11s ease-in-out infinite alternate;
+}
+
+.animate-btn-primary {
+  animation: btnGlowPulse 2.8s ease-in-out infinite;
+}
+
+.animate-btn-primary:hover {
+  animation-play-state: paused;
+  transform: translateY(-2px) scale(1.015);
+}
+
+.animate-btn-shimmer {
+  animation: btnShimmerSweep 3.8s ease-in-out infinite;
+}
+
+.animate-arrow-nudge {
+  animation: arrowNudge 2s ease-in-out infinite;
+}
+
+.animate-btn-secondary {
+  animation: btnSecondaryBreath 3.2s ease-in-out infinite 1.4s;
+}

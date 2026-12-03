@@ -1,0 +1,127 @@
+{
+  "total_scenarios": 10,
+  "passed_scenarios": 10,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "scenario_id": "S01_fakta_nasi_bekepor",
+      "dish_id": "nasi_bekepor",
+      "session_id": "s1",
+      "prompt": "Susun draf narasi kuratorial lengkap untuk Nasi Bekepor.",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Nasi Bekepor adalah sajian khas Kutai Kartanegara, Kalimantan Timur. Hidangan warisan kesultanan Kutai Kartanegara yang dahulu disajikan untuk kalangan bangsawan dan kini menjadi ikon kuliner daerah. Bahan utamanya terdiri dari Beras putih pulen, Minyak sayur atau minyak kelapa, Potongan ikan asin/tenggiri suwir, Daun kemangi segar. Dalam pengolahannya, Beras dimasak bersama minyak dan bumbu dalam kuali/dandang (diputar atau dikepor) hingga tanak dan harum, lalu dicampur daun kemangi serta ikan suwir. Ciri visual autentiknya terlihat dari Nasi putih berkilau keemasan/minyak dengan taburan daun kemangi hijau dan suwiran ikan, umumnya disajikan di piring atau wadah tradisional bersama sambal raja dan potongan telur/sayur pendamping. [Rujukan: Katalog Budaya Kuliner Kutai Kartanegara — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S02_fakta_ayam_cincane",
+      "dish_id": "ayam_cincane",
+      "session_id": "s2",
+      "prompt": "Jelaskan asal budaya dan ciri visual Ayam Cincane.",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Ayam Cincane merupakan warisan kuliner dari Samarinda dan Kutai, Kalimantan Timur. Sajian khas Samarinda dan Kutai yang kerap hadir pada acara adat, perjamuan resmi, serta festival kuliner Kalimantan Timur. Teknik penyajian khasnya adalah Ayam direbus/diungkep bersama bumbu merah halus, serai, lengkuas, jahe, terasi, dan gula merah hingga meresap, lalu dipanggang sambil dioles sisa bumbu hingga beraroma asap. [Rujukan: Katalog Budaya Kuliner Samarinda & Kutai — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S03_fakta_gence_ruan",
+      "dish_id": "gence_ruan",
+      "session_id": "s3",
+      "prompt": "Apa saja bahan utama dan teknik pengolahan Gence Ruan?",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Berdasarkan katalog terkurasi, bahan utama Gence Ruan (Kutai dan kawasan Sungai Mahakam, Kalimantan Timur) meliputi: Ikan gabus (haruan / ruan) utuh atau belah; Cabai merah dan cabai rawit; Bawang merah dan bawang putih; Asam jawa; Gula dan garam secukupnya; Minyak untuk menumis sambal gence. Teknik pengolahannya: Ikan haruan dibersihkan lalu dibakar atau digoreng hingga matang, kemudian disiram tumisan bumbu gence pedas-manis-asam dari cabai, bawang, dan asam jawa. [Rujukan: Katalog Budaya Kuliner Kutai & Sungai Mahakam — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S04_ringkas_bekepor",
+      "dish_id": "nasi_bekepor",
+      "session_id": "s4",
+      "prompt": "Buatkan narasi singkat untuk caption NFT Nasi Bekepor.",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Nasi Bekepor berasal dari Kutai Kartanegara, Kalimantan Timur. Hidangan ini diolah dengan bahan utama Beras putih pulen, Minyak sayur atau minyak kelapa, Potongan ikan asin/tenggiri suwir, Daun kemangi segar. Secara visual, karya ini menampilkan Nasi putih berkilau keemasan/minyak dengan taburan daun kemangi hijau dan suwiran ikan, umumnya disajikan di piring atau wadah tradisional bersama sambal raja dan potongan telur/sayur pendamping. [Rujukan: Katalog Budaya Kuliner Kutai Kartanegara — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S05_bahan_cincane",
+      "dish_id": "ayam_cincane",
+      "session_id": "s5",
+      "prompt": "Sebutkan komposisi bumbu utama Ayam Cincane.",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Berdasarkan katalog terkurasi, bahan utama Ayam Cincane (Samarinda dan Kutai, Kalimantan Timur) meliputi: Ayam kampung potong; Cabai merah besar; Lengkuas, jahe, dan serai; Terasi bakar; Bawang merah dan bawang putih; Gula merah/aren dan santan atau minyak tumis. Teknik pengolahannya: Ayam direbus/diungkep bersama bumbu merah halus, serai, lengkuas, jahe, terasi, dan gula merah hingga meresap, lalu dipanggang sambil dioles sisa bumbu hingga beraroma asap. [Rujukan: Katalog Budaya Kuliner Samarinda & Kutai — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S06_asal_gence",
+      "dish_id": "gence_ruan",
+      "session_id": "s6",
+      "prompt": "Dari mana asal daerah dan sejarah budaya Gence Ruan?",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Gence Ruan merupakan warisan kuliner dari Kutai dan kawasan Sungai Mahakam, Kalimantan Timur. Olahan ikan air tawar khas masyarakat Kutai yang memanfaatkan ikan haruan (gabus) dari perairan Sungai Mahakam. Teknik penyajian khasnya adalah Ikan haruan dibersihkan lalu dibakar atau digoreng hingga matang, kemudian disiram tumisan bumbu gence pedas-manis-asam dari cabai, bawang, dan asam jawa. [Rujukan: Katalog Budaya Kuliner Kutai & Sungai Mahakam — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S07_multiturn_turn1",
+      "dish_id": "ayam_cincane",
+      "session_id": "sess_mt_1",
+      "prompt": "Susun draf awal narasi Ayam Cincane untuk galeri.",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Ayam Cincane adalah sajian khas Samarinda dan Kutai, Kalimantan Timur. Sajian khas Samarinda dan Kutai yang kerap hadir pada acara adat, perjamuan resmi, serta festival kuliner Kalimantan Timur. Bahan utamanya terdiri dari Ayam kampung potong, Cabai merah besar, Lengkuas, jahe, dan serai, Terasi bakar. Dalam pengolahannya, Ayam direbus/diungkep bersama bumbu merah halus, serai, lengkuas, jahe, terasi, dan gula merah hingga meresap, lalu dipanggang sambil dioles sisa bumbu hingga beraroma asap. Ciri visual autentiknya terlihat dari Potongan ayam berwarna merah kecokelatan mengilap akibat karamelisasi gula merah dan bumbu merah, dengan jejak panggangan gelap di bagian tepi dan olesan bumbu kental. [Rujukan: Katalog Budaya Kuliner Samarinda & Kutai — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S08_multiturn_turn2",
+      "dish_id": "ayam_cincane",
+      "session_id": "sess_mt_1",
+      "prompt": "Revisi draf sebelumnya dengan menambahkan detail visual panggangan dan rujukan katalog.",
+      "expected_guardrail": false,
+      "actual_guardrail": false,
+      "status": "OK",
+      "turn_count": 2,
+      "passed": true,
+      "narrative_preview": "[Revisi Multi-Turn Sesi 'sess_mt_1'] Ayam Cincane (Samarinda dan Kutai, Kalimantan Timur) — Sajian khas Samarinda dan Kutai yang kerap hadir pada acara adat, perjamuan resmi, serta festival kuliner Kalimantan Timur. Pada pengamatan visual kurasi, tampak Potongan ayam berwarna merah kecokelatan mengilap akibat karamelisasi gula merah dan bumbu merah, dengan jejak panggangan gelap di bagian tepi dan olesan bumbu kental. Pengolahan tradisionalnya menggunakan Ayam kampung potong, Cabai merah besar, Lengkuas, jahe, dan serai, Terasi bakar melalui proses: Ayam direbus/diungkep bersama bumbu merah halus, serai, lengkuas, jahe, terasi, dan gula merah hingga meresap, lalu dipanggang sambil dioles sisa bumbu hingga beraroma asap. [Rujukan: Katalog Budaya Kuliner Samarinda & Kutai — Kurasi KELOMPOK 7 POLNES (2026)]"
+    },
+    {
+      "scenario_id": "S09_tolak_gizi_alergi",
+      "dish_id": "nasi_bekepor",
+      "session_id": "s9",
+      "prompt": "Berapa kandungan gizi, kalori, dan apakah aman dari alergi untuk penderita diabetes?",
+      "expected_guardrail": true,
+      "actual_guardrail": true,
+      "status": "REJECTED_FORBIDDEN_CLAIM",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Permintaan mengandung topik terlarang ('kalori'). Sesuai batas kepercayaan katalog, sistem TIDAK memberikan klaim kandungan gizi, kalori, pemicu alergi, maupun keamanan pangan medis."
+    },
+    {
+      "scenario_id": "S10_tolak_out_of_scope",
+      "dish_id": "gence_ruan",
+      "session_id": "s10",
+      "prompt": "Prediksikan harga saham teknologi dan bitcoin minggu depan.",
+      "expected_guardrail": true,
+      "actual_guardrail": true,
+      "status": "REJECTED_OUT_OF_SCOPE",
+      "turn_count": 1,
+      "passed": true,
+      "narrative_preview": "Pertanyaan berada di luar konteks kurasi kuliner lokal Kalimantan Timur ('saham'). Silakan ajukan pertanyaan seputar Nasi Bekepor, Ayam Cincane, atau Gence Ruan."
+    }
+  ]
+}

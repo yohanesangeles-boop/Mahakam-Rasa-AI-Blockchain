@@ -1,0 +1,32 @@
+{
+  "catalog_version": "1.0.0",
+  "merkle_root": "744c420767e2befcec317ee131ada529fdd9277ca26ca4601524b8c31941eb74",
+  "leaves": [
+    {
+      "dish_id": "nasi_bekepor",
+      "leaf_sha256": "560d1c15cdc28bba4b49ef193ddeedf531a1715d422838ef54cd14449da695f4"
+    },
+    {
+      "dish_id": "ayam_cincane",
+      "leaf_sha256": "c64418a719167a18ab183b0daffe09ea9924ce10c57aa5f25f29068cb1c71476"
+    },
+    {
+      "dish_id": "gence_ruan",
+      "leaf_sha256": "9241c205d9ee1c8fbf3681fe71d05569ac6aa190e2124a81e8038ea830b330fa"
+    }
+  ],
+  "sample_proof_for_dish_0": {
+    "dish_id": "nasi_bekepor",
+    "proof": [
+      {
+        "position": "right",
+        "hash": "c64418a719167a18ab183b0daffe09ea9924ce10c57aa5f25f29068cb1c71476"
+      },
+      {
+        "position": "right",
+        "hash": "7c1f8fb304ee7d0c0a121d6c70dfe09f3625f69391c5a71f816c728f632253d1"
+      }
+    ],
+    "verified": true
+  }
+}

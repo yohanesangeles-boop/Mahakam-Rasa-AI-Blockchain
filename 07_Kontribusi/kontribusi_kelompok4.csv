@@ -1,0 +1,5 @@
+NIM,nama,peran,komponen_utama,artefak_bukti
+246651045,Y Nai Kaki,Lead Integrasi AI-Web3 & Arsitektur,"CNN MobileNetV2, Layanan LLM, FastAPI, Smart Contract ERC-721",03_Source/backend-ai/train_pipeline.py; 03_Source/backend-ai/app/main.py; 03_Source/blockchain/contracts/GaleriKulinerNFT.sol
+246652001,Suci Tonglo,Kurasi Dataset & Pengujian LLM,"Katalog Fakta Kuliner, Manifest Anti-Leakage, 10 Skenario LLM",02_Data_dan_Aset/katalog_fakta_kuliner.json; 02_Data_dan_Aset/manifest.csv; 05_Test_dan_Deployment/AI/llm_10_scenarios_report.json
+246651046,Ian Maulana,Baseline SVM & Penyimpanan IPFS,"Ekstraksi Histogram+GLCM, Baseline SVM, Pinning & Verifikasi IPFS",03_Source/backend-ai/models/svm_glcm_kuliner.joblib; 05_Test_dan_Deployment/AI/metrics_cnn_vs_svm.json; 03_Source/backend-ai/ipfs_storage/
+246652003,Faiq Rafli Raihan,Pengujian Hardhat & DApp Web3,"14 Automated Tests Hardhat, Coverage >80%, Gas Report & Deploy Script",03_Source/blockchain/test/GaleriKulinerNFT.test.js; 05_Test_dan_Deployment/Blockchain/coverage_report.txt; 05_Test_dan_Deployment/Blockchain/gas_report.json

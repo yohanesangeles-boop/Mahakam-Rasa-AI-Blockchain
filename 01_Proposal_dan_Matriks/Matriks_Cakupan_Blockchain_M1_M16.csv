@@ -1,0 +1,11 @@
+Minggu,Topik_Blockchain,Implementasi_di_Proyek_P7,Bukti_Artefak,PIC
+M1,Pengantar Blockchain & Desentralisasi,Pencatatan kepemilikan & provenance karya budaya kuliner,README.md,Y Nai Kaki
+M2,Kriptografi Hash & Merkle Tree,Hashing SHA-256 & Merkle Proof katalog kuliner Kaltim,04_Portofolio_AI_dan_Blockchain/Portofolio_Blockchain/merkle_proof_output.json,Ian Maulana
+M3-M4,EVM & Dasar Solidity,Struktur CulinaryWork & mapping publishedWorkIds,03_Source/blockchain/contracts/GaleriKulinerNFT.sol,Y Nai Kaki
+M5-M6,Standar Token ERC-721 & URI,Pewarisan ERC721URIStorage & pembekuan tokenURI saat mint,03_Source/blockchain/contracts/GaleriKulinerNFT.sol,Y Nai Kaki
+M7,Keamanan & AccessControl,CURATOR_ROLE & custom errors anti-duplikasi workId,03_Source/blockchain/contracts/GaleriKulinerNFT.sol,Y Nai Kaki
+M8-M9,Automated Testing Hardhat,14 unit tests (mint, event, access control, transfer, revert),05_Test_dan_Deployment/Blockchain/hardhat_test_output.txt,Faiq Rafli Raihan
+M10,Code Coverage & Gas Profiling,Coverage >80% (Stmts 95.45% Lines 96.15%) & gas_report.json,05_Test_dan_Deployment/Blockchain/coverage_report.txt,Faiq Rafli Raihan
+M11-M12,IPFS & Content Addressing,Pinning media & metadata JSON + verifikasi SHA-256,03_Source/backend-ai/app/main.py,Ian Maulana
+M13-M14,Frontend Web3 (ethers v6),Koneksi MetaMask/Demo Localhost & eksekusi mintWork/transferFrom,03_Source/frontend/src/App.jsx,Faiq Rafli Raihan
+M15-M16,Deployment Localhost/Sepolia & Integrasi,Skrip deploy multi-jaringan & uji 6 skenario integrasi,03_Source/blockchain/scripts/deploy.js,Y Nai Kaki

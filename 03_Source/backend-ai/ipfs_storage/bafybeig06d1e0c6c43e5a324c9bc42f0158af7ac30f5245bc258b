@@ -1,0 +1,24 @@
+{
+  "name": "Nasi Bekepor Kutai",
+  "description": "Nasi Bekepor berasal dari Kutai Kartanegara, Kalimantan Timur. Hidangan ini diolah dengan bahan utama Beras putih pulen, Minyak sayur atau minyak kelapa, Potongan ikan asin/tenggiri suwir, Daun kemangi segar. Secara visual, karya ini menampilkan Nasi putih berkilau keemasan/minyak dengan taburan daun kemangi hijau dan suwiran ikan, umumnya disajikan di piring atau wadah tradisional bersama sambal raja dan potongan telur/sayur pendamping. [Rujukan: Katalog Budaya Kuliner Kutai Kartanegara — Kurasi Kelompok 4 POLNES (2026)]",
+  "workId": "WORK-VERIFY-001",
+  "dishCategory": "nasi_bekepor",
+  "creator": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "image": "ipfs://bafybeig5825ee700b001b890db0212129f0fe65951394f0f2ee0c",
+  "imageSha256": "5825ee700b001b890db0212129f0fe65951394f0f2ee0c67eb3d3fccc9b422b6",
+  "attributes": [
+    {
+      "trait_type": "Kategori Hidangan",
+      "value": "nasi_bekepor"
+    },
+    {
+      "trait_type": "Asal Budaya",
+      "value": "Kalimantan Timur"
+    },
+    {
+      "trait_type": "Skor Keyakinan CNN",
+      "value": 0.8686
+    }
+  ]
+}
+TAMPERED_TEST_BYTE

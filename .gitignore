@@ -1,0 +1,42 @@
+# Environment & Secrets (WAJIB DIABAIKAN)
+.env
+**/.env
+*.env
+**/*.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Virtual Environments & Python
+.venv/
+**/.venv/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.py[cod]
+
+# Node.js & Build Artifacts
+node_modules/
+**/node_modules/
+03_Source/frontend/dist/
+03_Source/blockchain/cache/
+03_Source/blockchain/artifacts/
+03_Source/blockchain/coverage/
+03_Source/blockchain/coverage.json
+
+# Model Weights (Berukuran Besar)
+*.pth
+*.h5
+*.onnx
+*.joblib
+
+# Raw & Processed Image Datasets (Agar Repo Ringan)
+02_Data_dan_Aset/raw_images/
+processed_images/
+**/processed_images/
+
+# Logs & Temp
+*.log
+_temp_doc/

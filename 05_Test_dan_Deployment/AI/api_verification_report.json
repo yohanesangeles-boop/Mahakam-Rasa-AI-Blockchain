@@ -1,0 +1,78 @@
+{
+  "verified_at": "2026-11-30T21:17:14.896927",
+  "total_checks": 8,
+  "passed_checks": 8,
+  "checks": [
+    {
+      "endpoint": "GET /api/health",
+      "status_code": 200,
+      "passed": true,
+      "detail": {
+        "status": "ok",
+        "python": "3.14.7",
+        "torch": "2.15.0+cpu",
+        "cnn_loaded": true,
+        "cnn_mode": "fine_tuned",
+        "svm_loaded": true,
+        "classes": [
+          "nasi_bekepor",
+          "ayam_cincane",
+          "gence_ruan"
+        ],
+        "ipfs_store_files": 0
+      }
+    },
+    {
+      "endpoint": "GET /api/catalog",
+      "status_code": 200,
+      "passed": true,
+      "dishes": [
+        "nasi_bekepor",
+        "ayam_cincane",
+        "gence_ruan"
+      ]
+    },
+    {
+      "endpoint": "POST /api/analyze (valid)",
+      "status_code": 200,
+      "passed": true,
+      "cnn_label": "nasi_bekepor",
+      "cnn_confidence": 0.8686,
+      "svm_label": "nasi_bekepor",
+      "image_sha256": "5825ee700b001b890db0212129f0fe65951394f0f2ee0c67eb3d3fccc9b422b6"
+    },
+    {
+      "endpoint": "POST /api/analyze (corrupt)",
+      "status_code": 400,
+      "passed": true,
+      "detail": "Berkas gambar rusak atau format tidak valid: cannot identify image file <_io.BytesIO object at 0x000001F6828B24D0>"
+    },
+    {
+      "endpoint": "POST /api/narrative (grounded & guardrail)",
+      "status_code": 200,
+      "passed": true,
+      "normal_status": "OK",
+      "guardrail_status": "REJECTED_FORBIDDEN_CLAIM"
+    },
+    {
+      "endpoint": "POST /api/ipfs/pin",
+      "status_code": 200,
+      "passed": true,
+      "tokenURI": "ipfs://bafybeig06d1e0c6c43e5a324c9bc42f0158af7ac30f5245bc258b",
+      "metadataCid": "bafybeig06d1e0c6c43e5a324c9bc42f0158af7ac30f5245bc258b"
+    },
+    {
+      "endpoint": "GET /ipfs/{cid}",
+      "status_code": 200,
+      "passed": true
+    },
+    {
+      "endpoint": "POST /api/ipfs/verify & simulate-tamper",
+      "status_code": 200,
+      "passed": true,
+      "before_tamper_valid": true,
+      "after_tamper_valid": false,
+      "tamper_reason": "SHA256_MISMATCH_TAMPERED"
+    }
+  ]
+}

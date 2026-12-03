@@ -1,0 +1,23 @@
+{
+  "name": "Amplang Ikan Tenggiri Khas Samarinda",
+  "description": "Amplang Kuku Macan merupakan warisan kuliner dari Samarinda, Kalimantan Timur. Camilan dan buah tangan ikonik Kota Samarinda yang berkembang dari tradisi pengolahan hasil perikanan Sungai Mahakam. Teknik penyajian khasnya adalah Daging ikan tenggiri atau pipih dihaluskan bersama bumbu dan tepung tapioka, dibentuk memanjang lalu dipotong serong menyerupai kuku macan sebelum digoreng hingga mengembang renyah. [Rujukan: Katalog Budaya Kuliner Kalimantan Timur — Kurasi Kelompok 7 POLNES (2026)]",
+  "workId": "WORK-AMPLANG_SAMARINDA-08143",
+  "dishCategory": "amplang_samarinda",
+  "creator": "0x6Ab7056B3c6D488cDA4400C1dF93Bbd857e8dC22",
+  "image": "ipfs://bafybeig1ca4edf93ccc5873ba442311c391da5db3164bbe2b0e0b",
+  "imageSha256": "1ca4edf93ccc5873ba442311c391da5db3164bbe2b0e0be2c2c608542fc274b6",
+  "attributes": [
+    {
+      "trait_type": "Kategori Hidangan",
+      "value": "amplang_samarinda"
+    },
+    {
+      "trait_type": "Asal Budaya",
+      "value": "Kalimantan Timur"
+    },
+    {
+      "trait_type": "Skor Keyakinan CNN",
+      "value": 0.9291
+    }
+  ]
+}

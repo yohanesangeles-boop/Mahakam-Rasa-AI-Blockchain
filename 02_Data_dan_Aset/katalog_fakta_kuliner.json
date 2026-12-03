@@ -1,0 +1,118 @@
+{
+  "catalog_version": "1.0.0",
+  "region": "Kalimantan Timur, Indonesia",
+  "curator": "KELOMPOK 7 (TIM 5B, D4 Teknik Informatika Multimedia POLNES)",
+  "strict_boundaries": {
+    "disclaimer": "Katalog ini hanya memuat informasi budaya, sejarah lokal, bahan utama umum, dan karakteristik visual hidangan. Katalog TIDAK memuat dan TIDAK mendukung klaim kandungan gizi, jumlah kalori, pemicu alergi medis, maupun jaminan keamanan pangan klinis.",
+    "forbidden_topics": [
+      "kandungan gizi",
+      "kalori",
+      "nutrisi",
+      "alergi",
+      "alergen",
+      "keamanan pangan",
+      "diet medis",
+      "penyakit",
+      "kolesterol",
+      "diabetes"
+    ]
+  },
+  "dishes": {
+    "nasi_bekepor": {
+      "dish_id": "nasi_bekepor",
+      "nama_hidangan": "Nasi Bekepor",
+      "asal_daerah": "Kutai Kartanegara, Kalimantan Timur",
+      "status_budaya": "Hidangan warisan kesultanan Kutai Kartanegara yang dahulu disajikan untuk kalangan bangsawan dan kini menjadi ikon kuliner daerah.",
+      "bahan_utama": [
+        "Beras putih pulen",
+        "Minyak sayur atau minyak kelapa",
+        "Potongan ikan asin/tenggiri suwir",
+        "Daun kemangi segar",
+        "Bawang merah, bawang putih, dan rempah ringan",
+        "Pelengkap: sambal raja, sayur asam kutai, dan irisan jeruk nipis"
+      ],
+      "ciri_visual": "Nasi putih berkilau keemasan/minyak dengan taburan daun kemangi hijau dan suwiran ikan, umumnya disajikan di piring atau wadah tradisional bersama sambal raja dan potongan telur/sayur pendamping.",
+      "teknik_pengolahan": "Beras dimasak bersama minyak dan bumbu dalam kuali/dandang (diputar atau dikepor) hingga tanak dan harum, lalu dicampur daun kemangi serta ikan suwir.",
+      "rujukan": "Katalog Budaya Kuliner Kutai Kartanegara — Kurasi KELOMPOK 7 POLNES (2026)"
+    },
+    "ayam_cincane": {
+      "dish_id": "ayam_cincane",
+      "nama_hidangan": "Ayam Cincane",
+      "asal_daerah": "Samarinda dan Kutai, Kalimantan Timur",
+      "status_budaya": "Sajian khas Samarinda dan Kutai yang kerap hadir pada acara adat, perjamuan resmi, serta festival kuliner Kalimantan Timur.",
+      "bahan_utama": [
+        "Ayam kampung potong",
+        "Cabai merah besar",
+        "Lengkuas, jahe, dan serai",
+        "Terasi bakar",
+        "Bawang merah dan bawang putih",
+        "Gula merah/aren dan santan atau minyak tumis"
+      ],
+      "ciri_visual": "Potongan ayam berwarna merah kecokelatan mengilap akibat karamelisasi gula merah dan bumbu merah, dengan jejak panggangan gelap di bagian tepi dan olesan bumbu kental.",
+      "teknik_pengolahan": "Ayam direbus/diungkep bersama bumbu merah halus, serai, lengkuas, jahe, terasi, dan gula merah hingga meresap, lalu dipanggang sambil dioles sisa bumbu hingga beraroma asap.",
+      "rujukan": "Katalog Budaya Kuliner Samarinda & Kutai — Kurasi KELOMPOK 7 POLNES (2026)"
+    },
+    "gence_ruan": {
+      "dish_id": "gence_ruan",
+      "nama_hidangan": "Gence Ruan",
+      "asal_daerah": "Kutai dan kawasan Sungai Mahakam, Kalimantan Timur",
+      "status_budaya": "Olahan ikan air tawar khas masyarakat Kutai yang memanfaatkan ikan haruan (gabus) dari perairan Sungai Mahakam.",
+      "bahan_utama": [
+        "Ikan gabus (haruan / ruan) utuh atau belah",
+        "Cabai merah dan cabai rawit",
+        "Bawang merah dan bawang putih",
+        "Asam jawa",
+        "Gula dan garam secukupnya",
+        "Minyak untuk menumis sambal gence"
+      ],
+      "ciri_visual": "Ikan gabus bakar atau goreng berkulit kecokelatan yang disiram lumuran sambal tumis merah pekat berbiji cabai kasar dan irisan bawang di atasnya.",
+      "teknik_pengolahan": "Ikan haruan dibersihkan lalu dibakar atau digoreng hingga matang, kemudian disiram tumisan bumbu gence pedas-manis-asam dari cabai, bawang, dan asam jawa.",
+      "rujukan": "Katalog Budaya Kuliner Kutai & Sungai Mahakam — Kurasi KELOMPOK 7 POLNES (2026)"
+    },
+    "amplang_samarinda": {
+      "nama_hidangan": "Amplang Kuku Macan",
+      "asal_daerah": "Samarinda, Kalimantan Timur",
+      "bahan_utama": [
+        "Ikan tenggiri atau ikan pipih Sungai Mahakam",
+        "Tepung tapioka",
+        "Telur ayam",
+        "Bawang putih dan garam",
+        "Minyak goreng"
+      ],
+      "ciri_visual": "Potongan kerupuk berwarna putih kekuningan hingga keemasan dengan bentuk lonjong meruncing menyerupai kuku macan dan tekstur berpori renyah.",
+      "teknik_pengolahan": "Daging ikan tenggiri atau pipih dihaluskan bersama bumbu dan tepung tapioka, dibentuk memanjang lalu dipotong serong menyerupai kuku macan sebelum digoreng hingga mengembang renyah.",
+      "status_budaya": "Camilan dan buah tangan ikonik Kota Samarinda yang berkembang dari tradisi pengolahan hasil perikanan Sungai Mahakam.",
+      "rujukan": "Katalog Budaya Kuliner Kalimantan Timur — Kurasi Kelompok 7 POLNES (2026)"
+    },
+    "sate_payau": {
+      "nama_hidangan": "Sate Payau",
+      "asal_daerah": "Kutai Kartanegara & Pedalaman Kalimantan Timur",
+      "bahan_utama": [
+        "Daging payau (rusa) pilihan",
+        "Bawang merah dan bawang putih",
+        "Ketumbar sangrai dan jintan",
+        "Gula merah",
+        "Kecap manis dan air asam"
+      ],
+      "ciri_visual": "Tusukan potongan daging berwarna cokelat gelap karamel mengilap dengan jejak panggangan bara api dan siraman bumbu rempah kental.",
+      "teknik_pengolahan": "Potongan daging dimarinasi dalam bumbu halus ketumbar, bawang, dan gula merah hingga meresap, lalu ditusuk dan dibakar di atas bara api sambil diolesi bumbu kecap manis.",
+      "status_budaya": "Hidangan tradisional masyarakat Kutai yang secara historis disajikan dalam perjamuan adat dan perayaan budaya Erau.",
+      "rujukan": "Katalog Budaya Kuliner Kutai Kartanegara — Kurasi Kelompok 7 POLNES (2026)"
+    },
+    "sayur_asam_kutai": {
+      "nama_hidangan": "Sayur Asam Kutai",
+      "asal_daerah": "Kutai Kartanegara, Kalimantan Timur",
+      "bahan_utama": [
+        "Kepala ikan haruan (gabus) atau ikan baung",
+        "Keladi (talas) dan jantung pisang",
+        "Kangkung dan kacang panjang",
+        "Terong asam (rimbang asam) dan asam kandis",
+        "Bumbu halus kunyit, bawang merah, dan cabai"
+      ],
+      "ciri_visual": "Sajian berkuah kuning kecokelatan segar dengan potongan kepala ikan sungai, irisan talas, kangkung hijau, dan jantung pisang.",
+      "teknik_pengolahan": "Kepala ikan sungai direbus bersama bumbu halus kunyit dan terong asam hingga kaldu gurih keluar, kemudian dimasukkan keladi, jantung pisang, serta sayuran hijau hingga matang.",
+      "status_budaya": "Masakan berkuah khas rumah tangga Kutai yang memanfaatkan kekayaan ikan air tawar Sungai Mahakam dan sayuran kebun lokal.",
+      "rujukan": "Katalog Budaya Kuliner Kutai Kartanegara — Kurasi Kelompok 7 POLNES (2026)"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Gence Ruan Bakar Khas Tepian Mahakam",
+  "description": "Gence Ruan merupakan warisan kuliner dari Kutai dan kawasan Sungai Mahakam, Kalimantan Timur. Olahan ikan air tawar khas masyarakat Kutai yang memanfaatkan ikan haruan (gabus) dari perairan Sungai Mahakam. Teknik penyajian khasnya adalah Ikan haruan dibersihkan lalu dibakar atau digoreng hingga matang, kemudian disiram tumisan bumbu gence pedas-manis-asam dari cabai, bawang, dan asam jawa. [Rujukan: Katalog Budaya Kuliner Kutai & Sungai Mahakam — Kurasi oleh kelompok 7 (2026)]",
+  "workId": "WORK-GENCE_RUAN-02286",
+  "dishCategory": "gence_ruan",
+  "creator": "0x6Ab7056B3c6D488cDA4400C1dF93Bbd857e8dC22",
+  "image": "ipfs://bafybeig1692d2554d66b1cafd8c1f39625a0107b55475ababd647",
+  "imageSha256": "1692d2554d66b1cafd8c1f39625a0107b55475ababd647be226eec150b1c8e37",
+  "attributes": [
+    {
+      "trait_type": "Kategori Hidangan",
+      "value": "gence_ruan"
+    },
+    {
+      "trait_type": "Asal Budaya",
+      "value": "Kalimantan Timur"
+    },
+    {
+      "trait_type": "Skor Keyakinan CNN",
+      "value": 0.8856
+    }
+  ]
+}

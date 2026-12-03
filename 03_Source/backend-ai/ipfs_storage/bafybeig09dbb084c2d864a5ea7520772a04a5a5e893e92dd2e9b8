@@ -1,0 +1,23 @@
+{
+  "name": "Nasi Bekepor Kutai Kartanegara — Edisi Kurasi #1",
+  "description": "Ayam Cincane merupakan warisan kuliner dari Samarinda dan Kutai, Kalimantan Timur. Sajian khas Samarinda dan Kutai yang kerap hadir pada acara adat, perjamuan resmi, serta festival kuliner Kalimantan Timur. Teknik penyajian khasnya adalah Ayam direbus/diungkep bersama bumbu merah halus, serai, lengkuas, jahe, terasi, dan gula merah hingga meresap, lalu dipanggang sambil dioles sisa bumbu hingga beraroma asap. [Rujukan: Katalog Budaya Kuliner Samarinda & Kutai — Kurasi Kelompok 7 POLNES (2026)]",
+  "workId": "WORK-AYAM_CINCANE-69180",
+  "dishCategory": "ayam_cincane",
+  "creator": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "image": "ipfs://bafybeig8a3bf9a1932f084bade59e862be5d0505b58e6e58673de",
+  "imageSha256": "8a3bf9a1932f084bade59e862be5d0505b58e6e58673dee66f5442330c326d1a",
+  "attributes": [
+    {
+      "trait_type": "Kategori Hidangan",
+      "value": "ayam_cincane"
+    },
+    {
+      "trait_type": "Asal Budaya",
+      "value": "Kalimantan Timur"
+    },
+    {
+      "trait_type": "Skor Keyakinan CNN",
+      "value": 0.8366
+    }
+  ]
+}
