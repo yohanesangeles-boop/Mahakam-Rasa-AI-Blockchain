@@ -37,6 +37,12 @@ node_modules/
 processed_images/
 **/processed_images/
 
+# Large Video Files (>100 MB GitHub Limit)
+*.mp4
+*.mov
+*.mkv
+
 # Logs & Temp
 *.log
 _temp_doc/
+_temp_pptx/
